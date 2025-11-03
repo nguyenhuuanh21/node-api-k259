@@ -1,6 +1,7 @@
 module.exports = {
     mongo: {
-        uri: process.env.DB_URI || 'mongodb://127.0.0.1:27017/node-api-k259',
+        // uri: process.env.DB_URI || 'mongodb://127.0.0.1:27017/node-api-k259',
+        uri: process.env.DB_URI || 'mongodb+srv://nguyenhuuanh:anhkk123@node-api-k259.mze7ozo.mongodb.net/node-api-k259?appName=node-api-k259',
     },
     redis: {
         username:process.env.REDIS_USERNAME || 'default',
